@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-- Final Year B.Tech AI & ML Student | Expected Graduation 2026  
+-  B.Tech AI & ML Graduated | 2026  
 - Dream: Build AI that detects **known, unknown, and hidden diseases**
 - Passionate about **LLMs, MLOps, Generative AI, and Computer Vision**
 - Currently preparing for **GATE & Off-Campus**
